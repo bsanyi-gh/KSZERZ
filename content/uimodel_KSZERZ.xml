@@ -1,0 +1,976 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="KSZERZ" info="Adatszolgáltatás a bizalmi vagyonkezelési jogviszony alapján kezelt vagyon és a magánalapítványi vagyon egyes vagyonelemeinek kiadásakor figyelembe vehető szerzési értékkel összefüggésben" mainDocumentId="KSZERZA" major="5" minor="0" mukodesiMod="NORMAL" name="KSZERZ kötegelt nyomtatvány" templateType="multi" tipus="ADATSZOLGALTATAS" webDefaultLength="4" webInfo="Adatszolgáltatás a bizalmi vagyonkezelési jogviszony alapján kezelt vagyon és a magánalapítványi vagyon egyes vagyonelemeinek kiadásakor figyelembe vehető szerzési értékkel összefüggésben" webName="KSZERZ" webOnell="false">
+    <Form id="KSZERZA" name="KSZERZA" webDefaultLength="4" webInfo="Adatszolgáltatás a bizalmi vagyonkezelési jogviszony alapján kezelt vagyon és a magánalapítványi vagyon egyes vagyonelemeinek kiadásakor figyelembe vehető szerzési értékkel összefüggésben" webName="KSZERZA">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="KSZERZA_G_120002.html" fgroupType="NORMAL" id="120002" name="Adatszolgáltató adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001C001A" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adoszam" webLength="2" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001C003A" label="Jogelőd adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="jogelod_adoszam" webLength="2" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG1_G1_I1_IG3">
+                        <Field id="0A0001C004A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="nev" webLength="8" wId="FG1_G1_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="KSZERZA_G_120004.html" fgroupType="NORMAL" id="120004" name="Ügyintéző adatai" wId="FG2">
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001C005A" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_neve" webLength="8" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="80" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001C006A" label="Telefonszáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ugyintezo_telefonszama" webLength="4" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="KSZERZA_G_120003.html" fgroupType="NORMAL" id="120003" name="Adatszolgáltatás jellemzői" wId="FG3">
+            <Fid>0A0001D001A</Fid>
+            <Fid>35792</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001D003A</Fid>
+            <Fid>0A0001A00500A</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="35792" label="Időszak (év-hónap)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="adatszolg_string" webLength="2" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####-##" maxLength="7" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="0A0001D002A" label="Jellege" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="adatszolg_jellege" webLength="2" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="0A0001C002A" label="Hibásnak minősített adatszolgáltatás vonalkódja" labelGrid="4" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vonalkod" webLength="3" wId="FG3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG3_H2">
+                <Field id="0A0001D003A" label="Az adatszolgáltatásban érintett magánszemélyek száma" labelGrid="5" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="maganszemelyek_szama" webLength="2" wId="FG3_H2_F1" calculated="true" default="false" irids="3" mask="#######" maxLength="7" metaType="2"/>
+            </Layout>
+        </FieldGroup>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="KSZERZA_M_120001.html" id="120001" leaf="true" name="Azonosító adatok" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120004</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <Msg>Ugyanazon magánszemélyre csak egy részbizonylat tölthető ki. (Hibakód=&lt;M043&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101001</CalcId>
+            <Msg>A számított mezők kezelése ki van kapcsolva. Kérjük, hogy a képernyő bal oldalán található "Kitöltő beállításai" menüpontban kattintsa be, hogy a program kezelje a számított mezőket.   (Hibakód=&lt;M044&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>101002</CalcId>
+            <Msg>A főbizonylathoz legalább egy magánszemélyre vonatkozó részbizonylat kitöltése kötelező! (Hibakód=&lt;M027&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101003</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>9</CalcId>
+            <Msg>Az adószám kötelezően kitöltendő! (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>70</CalcId>
+            <Msg>Az adatszolgáltató adószáma helytelen! (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>11</CalcId>
+            <CalcId>14</CalcId>
+            <Msg>Az adatszolgáltató adószáma és a jogelőd adószáma nem lehet azonos. (Hibakód=&lt;M016&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>60</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódja helytelen. (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="warning">
+            <CalcId>61</CalcId>
+            <Msg>A hibásnak minősített adatszolgáltatás vonalkódját abban az esetben kell kitölteni, ha felhívást kapott a NAV-tól az adatszolgáltatás javítására! (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>12</CalcId>
+            <Msg>Csak akkor tölthető ki a jogelőd adószáma, ha az adatszolgáltató adószámát is megadja. (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>13</CalcId>
+            <Msg>Az Ön által feltüntetett adószám hibás. / Csoportos áfa (áfa kód = 5), illetve csoportos társasági adó alanyok (áfa kód=6) ezt a bizonylatot nem nyújthatják be.  (Hibakód=&lt;992753/q002&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>33</CalcId>
+            <CalcId>53</CalcId>
+            <CalcId>56</CalcId>
+            <Msg>A beírt adat nem kezdődhet szóközzel. (Hibakód=&lt;M032&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>34</CalcId>
+            <Msg>Az adatszolgáltató neve kötelezően kitöltendő! (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="warning">
+            <CalcId>54</CalcId>
+            <CalcId>57</CalcId>
+            <Msg>Kérjük, töltse ki az ügyintéző nevét és telefonszámát! (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="warning">
+            <CalcId>55</CalcId>
+            <CalcId>59</CalcId>
+            <Msg>Kérjük, adja meg az ügyintéző nevét és elérhetőségét! (Hibakód=&lt;M031&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="error">
+            <CalcId>68</CalcId>
+            <CalcId>75</CalcId>
+            <CalcId>78</CalcId>
+            <CalcId>79</CalcId>
+            <Msg>Az adatszolgáltatással érintett időszak kötelezően kitöltendő. Az adatszolgáltatást legkorábban 2023. december hónapra lehet benyújtani, és nem írható be előremutató dátum. (Hibakód=&lt;M030&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>6</CalcId>
+            <Msg>Ha valamelyik részbizonylaton bejelölte, hogy az adatszolgáltatás helyesbítésnek minősül, akkor a főbizonylaton és a többi részbizonylaton is jelölnie kell. (Hibakód=&lt;M021&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>67</CalcId>
+            <Msg>Ha helyesbítő adatszolgáltatást nyújt be (a Főbizonylaton az adatszolgáltatás jellegénél helyesbítést jelölt), akkor mindegyik részbizonylaton jelölnie kell, hogy az adatszolgáltatás helyesbítésnek minősül. (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>5</CalcId>
+            <Msg>Az érintett magánszemélyek száma megegyezik a kitöltött részbizonylatok számával. (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>71</CalcId>
+            <Msg>Futtassa a számított mezők újraszámítását! (Hibakód=&lt;1094952/w010&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120004</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <ValuesList id="17636734" index="1">
+            <List>H=Helyesbítés</List>
+            <Value>H</Value>
+        </ValuesList>
+    </Form>
+    <Form id="KSZERZM" name="KSZERZM" webDefaultLength="4" webInfo="Adatszolgáltatás a bizalmi vagyonkezelési jogviszony alapján kezelt vagyon és a magánalapítványi vagyon egyes vagyonelemeinek kiadásakor figyelembe vehető szerzési értékkel összefüggésben" webName="KSZERZM">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynGroup chainId="120005">
+            <ButtonText name="add" value="900000"/>
+            <ButtonText name="remove" value="900001"/>
+            <ButtonText name="first" value="900002"/>
+            <ButtonText name="next" value="900003"/>
+            <ButtonText name="prev" value="900004"/>
+            <ButtonText name="last" value="900005"/>
+            <ButtonText name="n_element" value="900006"/>
+        </DynGroup>
+        <DynGroup chainId="120024">
+            <ButtonText name="add" value="900007"/>
+            <ButtonText name="remove" value="900008"/>
+            <ButtonText name="first" value="900009"/>
+            <ButtonText name="next" value="900010"/>
+            <ButtonText name="prev" value="900011"/>
+            <ButtonText name="last" value="900012"/>
+            <ButtonText name="n_element" value="900013"/>
+        </DynGroup>
+        <DynamicStructure id="120006" maxCount="99">
+            <PartIndex fgId="120006" index="0"/>
+        </DynamicStructure>
+        <DynamicStructure id="120025" maxCount="99">
+            <PartIndex fgId="120025" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="true" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="KSZERZM_G_120002.html" fgroupType="NORMAL" id="120002" name="Magánszemély adatai" wId="FG1">
+            <Fid>0A0001C001A</Fid>
+            <Fid>0A0001C002A</Fid>
+            <Fid>0A0001C003A</Fid>
+            <Fid>0A0001C004A</Fid>
+            <Fid>0A0001C005A</Fid>
+            <Fid>0A0001C006A</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I2">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I2_IG1">
+                        <Field id="0A0001C003A" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kedvezm_adóazon" webLength="2" wId="FG1_G1_I2_IG1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G2">
+                <Layout type="INLINE" wId="FG1_G2_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G2_I1_IG1">
+                        <Field id="0A0001C004A" label="Titulusa" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="titulus" webLength="2" wId="FG1_G2_I1_IG1_F1" calculated="false" default="false" dynList="false" irids="8" matrixDelimiter="=" matrixFieldColNum="1" matrixFieldList="1,2" matrixId="egyseges_titulus" maxLength="20" metaType="1" validation="false"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG2">
+                        <Field id="0A0001C005A" label="Családi neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="vnev" webLength="5" wId="FG1_G2_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="5" type="INLINE_GROUP" wId="FG1_G2_I1_IG3">
+                        <Field id="0A0001C006A" label="Utóneve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="knev" webLength="5" wId="FG1_G2_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="40" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" webHelp="KSZERZM_G_120003.html" fgroupType="NORMAL" id="120003" name="Adatszolgáltatás jellege" wId="FG2">
+            <Fid>0A0001D001A</Fid>
+            <Fid>0A0001D002A</Fid>
+            <Layout type="HORIZONTAL" wId="FG2_H1">
+                <Field id="0A0001D001A" label="Jelölje &quot;H&quot; betűvel, ha az adatszolgáltatása adózói javításnak (helyesbítésnek) minősül!" labelGrid="9" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="helyesbites" webLength="1" wId="FG2_H1_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="2"/>
+            </Layout>
+            <Layout type="HORIZONTAL" wId="FG2_H2">
+                <Field id="0A0001D002A" label="Jelölje &quot;T&quot; betűvel, ha a magánszeméllyel kapcsolatosan adatszolgáltatási kötelezettség nem terhelte!" labelGrid="9" labelPosition="LEFT" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="torles" webLength="1" wId="FG2_H2_F1" calculated="false" default="false" dynList="false" irids="1" maxLength="1" metaType="1" validation="true" valuesListIndex="3"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120005" chainView="HORIZONTAL" defaultGroup="false" index="2" maxCount="99" nextId="120006" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120006" name="Vagyoni érték kiadásakor a kedvezményezett, juttatásban részesülő magánszemély által  figyelembe vehető szerzési érték az Szja tv. 65/C. §  2023. szeptember 12-től 2026. augusztus 30-ig hatályos (9) bekezdése alapján" wId="FG3">
+            <Fid>0BXXXXC0001CA</Fid>
+            <Fid>0BXXXXC0002CA</Fid>
+            <Fid>0BXXXXC0003AA</Fid>
+            <Fid>0BXXXXC0003BA</Fid>
+            <Fid>0BXXXXC0003CA</Fid>
+            <Fid>0BXXXXC0004AA</Fid>
+            <Fid>0BXXXXC0004BA</Fid>
+            <Fid>0BXXXXC0004CA</Fid>
+            <Fid>0BXXXXC0005AA</Fid>
+            <Fid>0BXXXXC0005BA</Fid>
+            <Fid>0BXXXXC0005CA</Fid>
+            <Fid>0BXXXXC0006AA</Fid>
+            <Fid>0BXXXXC0006BA</Fid>
+            <Fid>0BXXXXC0006CA</Fid>
+            <Fid>0BXXXXC0007AA</Fid>
+            <Fid>0BXXXXC0007BA</Fid>
+            <Fid>0BXXXXC0007CA</Fid>
+            <Fid>0BXXXXC0008AA</Fid>
+            <Fid>0BXXXXC0008BA</Fid>
+            <Fid>0BXXXXC0008CA</Fid>
+            <Fid>0BXXXXC0009AA</Fid>
+            <Fid>0BXXXXC0009BA</Fid>
+            <Fid>0BXXXXC0009CA</Fid>
+            <Fid>0BXXXXC0010AA</Fid>
+            <Fid>0BXXXXC0010BA</Fid>
+            <Fid>0BXXXXC0010CA</Fid>
+            <Fid>0BXXXXC0011AA</Fid>
+            <Fid>0BXXXXC0011BA</Fid>
+            <Fid>0BXXXXC0011CA</Fid>
+            <Fid>0BXXXXC0012CA</Fid>
+            <Fid>120019</Fid>
+            <Fid>120020</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout label="1. A vagyonkiadással érintett vagyon adószáma (ha a vagyon önálló adószámmal rendelkezik)" type="SUBTITLE" wId="FG3_ST1">
+                <Layout type="GROUP" wId="FG3_ST1_G1">
+                    <Layout type="INLINE" wId="FG3_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST1_G1_I1_IG1">
+                            <Field ariaText="1. A vagyonkiadással érintett vagyon adószáma (ha a vagyon önálló adószámmal rendelkezik)" id="0BXXXXC0001CA" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C1" webLength="3" wId="FG3_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="KSZERZM_D_22504.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2. Vagyonkiadás (juttatás) időpontja" type="SUBTITLE" wId="FG3_ST2">
+                <Layout type="GROUP" wId="FG3_ST2_G1">
+                    <Layout type="INLINE" wId="FG3_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST2_G1_I1_IG1">
+                            <Field ariaText="2. Vagyonkiadás (juttatás) időpontja" id="0BXXXXC0002CA" label="" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]C2" webLength="3" wId="FG3_ST2_G1_I1_IG1_F1" calculated="false" default="false" help="KSZERZM_D_22505.html" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="3. Termőföld szerzési értéke*" type="SUBTITLE" wId="FG3_ST3">
+                <Layout type="GROUP" wId="FG3_ST3_G1">
+                    <Layout type="INLINE" wId="FG3_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST3_G1_I1_IG1">
+                            <Field id="0BXXXXC0003AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A3" webLength="2" wId="FG3_ST3_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37798.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST3_G1_I1_IG2">
+                            <Field id="0BXXXXC0003BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B3" webLength="3" wId="FG3_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST3_G1_I1_IG3">
+                            <Field id="0BXXXXC0003CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C3" webLength="3" wId="FG3_ST3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="4. Ingatlan szerzési értéke*" type="SUBTITLE" wId="FG3_ST4">
+                <Layout type="GROUP" wId="FG3_ST4_G1">
+                    <Layout type="INLINE" wId="FG3_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST4_G1_I1_IG1">
+                            <Field id="0BXXXXC0004AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A4" webLength="2" wId="FG3_ST4_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37799.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST4_G1_I1_IG2">
+                            <Field id="0BXXXXC0004BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B4" webLength="3" wId="FG3_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST4_G1_I1_IG3">
+                            <Field id="0BXXXXC0004CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C4" webLength="3" wId="FG3_ST4_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="5. Ingatlanra vonatkozó  vagyoni értékű jog szerzési értéke*" type="SUBTITLE" wId="FG3_ST5">
+                <Layout type="GROUP" wId="FG3_ST5_G1">
+                    <Layout type="INLINE" wId="FG3_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST5_G1_I1_IG1">
+                            <Field id="0BXXXXC0005AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A5" webLength="2" wId="FG3_ST5_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37800.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST5_G1_I1_IG2">
+                            <Field id="0BXXXXC0005BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B5" webLength="3" wId="FG3_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST5_G1_I1_IG3">
+                            <Field id="0BXXXXC0005CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C5" webLength="3" wId="FG3_ST5_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="6. Ingó vagyontárgy szerzési értéke*" type="SUBTITLE" wId="FG3_ST6">
+                <Layout type="GROUP" wId="FG3_ST6_G1">
+                    <Layout type="INLINE" wId="FG3_ST6_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST6_G1_I1_IG1">
+                            <Field id="0BXXXXC0006AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A6" webLength="2" wId="FG3_ST6_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37801.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST6_G1_I1_IG2">
+                            <Field id="0BXXXXC0006BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B6" webLength="3" wId="FG3_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST6_G1_I1_IG3">
+                            <Field id="0BXXXXC0006CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C6" webLength="3" wId="FG3_ST6_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="7. Értékpapír szerzési értéke*" type="SUBTITLE" wId="FG3_ST7">
+                <Layout type="GROUP" wId="FG3_ST7_G1">
+                    <Layout type="INLINE" wId="FG3_ST7_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST7_G1_I1_IG1">
+                            <Field id="0BXXXXC0007AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A7" webLength="2" wId="FG3_ST7_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37802.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST7_G1_I1_IG2">
+                            <Field id="0BXXXXC0007BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B7" webLength="3" wId="FG3_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST7_G1_I1_IG3">
+                            <Field id="0BXXXXC0007CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C7" webLength="3" wId="FG3_ST7_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="8. Értékpapírra vonatkozó jog  szerzési értéke*" type="SUBTITLE" wId="FG3_ST8">
+                <Layout type="GROUP" wId="FG3_ST8_G1">
+                    <Layout type="INLINE" wId="FG3_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG1">
+                            <Field id="0BXXXXC0008AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A8" webLength="2" wId="FG3_ST8_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37803.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG2">
+                            <Field id="0BXXXXC0008BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B8" webLength="3" wId="FG3_ST8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST8_G1_I1_IG3">
+                            <Field id="0BXXXXC0008CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C8" webLength="3" wId="FG3_ST8_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="9. Egyéb, az 5. és a 8. sorban  nem szereplő jog szerzési értéke*" type="SUBTITLE" wId="FG3_ST9">
+                <Layout type="GROUP" wId="FG3_ST9_G1">
+                    <Layout type="INLINE" wId="FG3_ST9_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST9_G1_I1_IG1">
+                            <Field id="0BXXXXC0009AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A9" webLength="2" wId="FG3_ST9_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37804.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST9_G1_I1_IG2">
+                            <Field id="0BXXXXC0009BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B9" webLength="3" wId="FG3_ST9_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST9_G1_I1_IG3">
+                            <Field id="0BXXXXC0009CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C9" webLength="3" wId="FG3_ST9_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="10. Kriptoeszköz szerzési értéke*" type="SUBTITLE" wId="FG3_ST10">
+                <Layout type="GROUP" wId="FG3_ST10_G1">
+                    <Layout type="INLINE" wId="FG3_ST10_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST10_G1_I1_IG1">
+                            <Field id="0BXXXXC0010AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A10" webLength="2" wId="FG3_ST10_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37805.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST10_G1_I1_IG2">
+                            <Field id="0BXXXXC0010BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B10" webLength="3" wId="FG3_ST10_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST10_G1_I1_IG3">
+                            <Field id="0BXXXXC0010CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C10" webLength="3" wId="FG3_ST10_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="11. Egyéb, a 3-10. sorokban  fel nem tüntetett vagyoni érték  szerzési értéke*" type="SUBTITLE" wId="FG3_ST11">
+                <Layout type="GROUP" wId="FG3_ST11_G1">
+                    <Layout type="INLINE" wId="FG3_ST11_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG3_ST11_G1_I1_IG1">
+                            <Field id="0BXXXXC0011AA" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[01]A11" webLength="2" wId="FG3_ST11_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37806.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST11_G1_I1_IG2">
+                            <Field id="0BXXXXC0011BA" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[01]B11" webLength="3" wId="FG3_ST11_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST11_G1_I1_IG3">
+                            <Field id="0BXXXXC0011CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C11" webLength="3" wId="FG3_ST11_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="12. Vagyonelemek szerzési értéke összesen (3-11. sorok összege)" type="SUBTITLE" wId="FG3_ST12">
+                <Layout type="GROUP" wId="FG3_ST12_G1">
+                    <Layout type="INLINE" wId="FG3_ST12_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_ST12_G1_I1_IG1">
+                            <Field id="0BXXXXC0012CA" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[01]C12" webLength="3" wId="FG3_ST12_G1_I1_IG1_F1" calculated="true" default="false" help="KSZERZM_D_37756.html" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG3_G13">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG3_G13_V1">
+                    <Field id="120019" label="* Vagyoni elemek és kiadásuk módja esetén válassza az 1-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos megjelenési formában történik." mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="12" wId="FG3_G13_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG3_V14">
+                <Field id="120020" label="Válassza a 2-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemtől eltérő formában történik." mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="12" wId="FG3_V14_F1" calculated="false" default="false" irids="0" metaType="0"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120024" chainView="HORIZONTAL" defaultGroup="false" index="3" maxCount="99" nextId="120025" toggleSwitch="false" type="DYNAMIC" fgroupType="NORMAL" id="120025" name="Vagyoni érték kiadásakor a kedvezményezett, juttatásban részesülő magánszemély által  figyelembe vehető szerzési érték az Szja tv. 65/C. §  2026. augusztus 31-étől hatályos (7) bekezdése alapján" wId="FG4">
+            <Fid>0DXXXXC50000A</Fid>
+            <Fid>0DXXXXC50001A</Fid>
+            <Fid>0DXXXXC50015A</Fid>
+            <Fid>0DXXXXC50012A</Fid>
+            <Fid>0DXXXXC50002A</Fid>
+            <Fid>0DXXXXC50016A</Fid>
+            <Fid>0DXXXXC50013A</Fid>
+            <Fid>0DXXXXC50003A</Fid>
+            <Fid>0DXXXXC50017A</Fid>
+            <Fid>0DXXXXC50014A</Fid>
+            <Fid>0DXXXXC50004A</Fid>
+            <Fid>0DXXXXC50018A</Fid>
+            <Fid>0DXXXXC50005A</Fid>
+            <Fid>0DXXXXC50019A</Fid>
+            <Fid>0DXXXXC50006A</Fid>
+            <Fid>0DXXXXC50020A</Fid>
+            <Fid>0DXXXXC50007A</Fid>
+            <Fid>0DXXXXC50021A</Fid>
+            <Fid>0DXXXXC50008A</Fid>
+            <Fid>0DXXXXC50009A</Fid>
+            <Fid>0DXXXXC50023A</Fid>
+            <Fid>0DXXXXC50010A</Fid>
+            <Fid>0DXXXXC50011A</Fid>
+            <Fid>120038</Fid>
+            <Fid>120039</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout label="1. A vagyonkiadással érintett vagyon adószáma (ha a vagyon önálló adószámmal rendelkezik)" type="SUBTITLE" wId="FG4_ST1">
+                <Layout type="GROUP" wId="FG4_ST1_G1">
+                    <Layout type="INLINE" wId="FG4_ST1_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST1_G1_I1_IG1">
+                            <Field ariaText="1. A vagyonkiadással érintett vagyon adószáma (ha a vagyon önálló adószámmal rendelkezik)" id="0DXXXXC50000A" label="" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C1" webLength="3" wId="FG4_ST1_G1_I1_IG1_F1" calculated="false" default="false" help="KSZERZM_D_37824.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="2. Vagyonkiadás (juttatás) időpontja" type="SUBTITLE" wId="FG4_ST2">
+                <Layout type="GROUP" wId="FG4_ST2_G1">
+                    <Layout type="INLINE" wId="FG4_ST2_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST2_G1_I1_IG1">
+                            <Field ariaText="2. Vagyonkiadás (juttatás) időpontja" id="0DXXXXC50001A" label="" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]C2" webLength="3" wId="FG4_ST2_G1_I1_IG1_F1" calculated="false" default="false" help="KSZERZM_D_37825.html" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="3. Termőföld szerzési értéke*" type="SUBTITLE" wId="FG4_ST3">
+                <Layout type="GROUP" wId="FG4_ST3_G1">
+                    <Layout type="INLINE" wId="FG4_ST3_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG1">
+                            <Field id="0DXXXXC50015A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A3" webLength="2" wId="FG4_ST3_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37846.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG2">
+                            <Field id="0DXXXXC50012A" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]B3" webLength="3" wId="FG4_ST3_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST3_G1_I1_IG3">
+                            <Field id="0DXXXXC50002A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C3" webLength="3" wId="FG4_ST3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="4. Ingatlan szerzési értéke*" type="SUBTITLE" wId="FG4_ST4">
+                <Layout type="GROUP" wId="FG4_ST4_G1">
+                    <Layout type="INLINE" wId="FG4_ST4_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG1">
+                            <Field id="0DXXXXC50016A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A4" webLength="2" wId="FG4_ST4_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37847.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG2">
+                            <Field id="0DXXXXC50013A" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]B4" webLength="3" wId="FG4_ST4_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST4_G1_I1_IG3">
+                            <Field id="0DXXXXC50003A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C4" webLength="3" wId="FG4_ST4_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="5. Ingatlanra vonatkozó   vagyoni értékű jog szerzési értéke*" type="SUBTITLE" wId="FG4_ST5">
+                <Layout type="GROUP" wId="FG4_ST5_G1">
+                    <Layout type="INLINE" wId="FG4_ST5_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST5_G1_I1_IG1">
+                            <Field id="0DXXXXC50017A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A5" webLength="2" wId="FG4_ST5_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37848.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST5_G1_I1_IG2">
+                            <Field id="0DXXXXC50014A" label="Vagyonelem bevitelének időpontja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="[02]B5" webLength="3" wId="FG4_ST5_G1_I1_IG2_F1" calculated="false" default="false" irids="3" mask="20##-##-##" maxLength="8" metaType="2"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST5_G1_I1_IG3">
+                            <Field id="0DXXXXC50004A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C5" webLength="3" wId="FG4_ST5_G1_I1_IG3_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="6. Ingó vagyontárgy szerzési értéke*" type="SUBTITLE" wId="FG4_ST6">
+                <Layout type="GROUP" wId="FG4_ST6_G1">
+                    <Layout type="INLINE" wId="FG4_ST6_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST6_G1_I1_IG1">
+                            <Field id="0DXXXXC50018A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A6" webLength="2" wId="FG4_ST6_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37849.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST6_G1_I1_IG2">
+                            <Field id="0DXXXXC50005A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C6" webLength="3" wId="FG4_ST6_G1_I1_IG2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="7. Értékpapír szerzési értéke*" type="SUBTITLE" wId="FG4_ST7">
+                <Layout type="GROUP" wId="FG4_ST7_G1">
+                    <Layout type="INLINE" wId="FG4_ST7_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST7_G1_I1_IG1">
+                            <Field id="0DXXXXC50019A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A7" webLength="2" wId="FG4_ST7_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37850.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST7_G1_I1_IG2">
+                            <Field id="0DXXXXC50006A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C7" webLength="3" wId="FG4_ST7_G1_I1_IG2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="8. Értékpapírra vonatkozó jog  szerzési értéke*" type="SUBTITLE" wId="FG4_ST8">
+                <Layout type="GROUP" wId="FG4_ST8_G1">
+                    <Layout type="INLINE" wId="FG4_ST8_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST8_G1_I1_IG1">
+                            <Field id="0DXXXXC50020A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A8" webLength="2" wId="FG4_ST8_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37851.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST8_G1_I1_IG2">
+                            <Field id="0DXXXXC50007A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C8" webLength="3" wId="FG4_ST8_G1_I1_IG2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="9. Egyéb, az 5. és a 8. sorban  nem szereplő jog szerzési értéke*" type="SUBTITLE" wId="FG4_ST9">
+                <Layout type="GROUP" wId="FG4_ST9_G1">
+                    <Layout type="INLINE" wId="FG4_ST9_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST9_G1_I1_IG1">
+                            <Field id="0DXXXXC50021A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A9" webLength="2" wId="FG4_ST9_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37852.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST9_G1_I1_IG2">
+                            <Field id="0DXXXXC50008A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C9" webLength="3" wId="FG4_ST9_G1_I1_IG2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="10. Kriptoeszköz szerzési értéke" type="SUBTITLE" wId="FG4_ST10">
+                <Layout type="GROUP" wId="FG4_ST10_G1">
+                    <Layout type="INLINE" wId="FG4_ST10_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST10_G1_I1_IG1">
+                            <Field id="0DXXXXC50009A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C10" webLength="3" wId="FG4_ST10_G1_I1_IG1_F1" calculated="false" default="false" help="KSZERZM_D_37833.html" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="11. Egyéb, a 3-10. sorokban  fel nem tüntetett vagyoni érték  szerzési értéke*" type="SUBTITLE" wId="FG4_ST11">
+                <Layout type="GROUP" wId="FG4_ST11_G1">
+                    <Layout type="INLINE" wId="FG4_ST11_G1_I1">
+                        <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG4_ST11_G1_I1_IG1">
+                            <Field id="0DXXXXC50023A" label="Vagyoni elem kiadásának módja" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="[02]A11" webLength="2" wId="FG4_ST11_G1_I1_IG1_F1" calculated="false" default="false" dynList="false" help="KSZERZM_D_37854.html" irids="3" maxLength="1" metaType="2" validation="true" valuesListIndex="4"/>
+                        </Layout>
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST11_G1_I1_IG2">
+                            <Field id="0DXXXXC50010A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C11" webLength="3" wId="FG4_ST11_G1_I1_IG2_F1" calculated="false" default="false" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout label="12. Vagyonelemek szerzési értéke összesen (3-11. sorok összege)" type="SUBTITLE" wId="FG4_ST12">
+                <Layout type="GROUP" wId="FG4_ST12_G1">
+                    <Layout type="INLINE" wId="FG4_ST12_G1_I1">
+                        <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG4_ST12_G1_I1_IG1">
+                            <Field id="0DXXXXC50011A" label="Vagyonelem szerzési értéke" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="[02]C12" webLength="3" wId="FG4_ST12_G1_I1_IG1_F1" calculated="true" default="false" help="KSZERZM_D_37835.html" irids="3" maxLength="11" metaType="2"/>
+                        </Layout>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG4_G13">
+                <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG4_G13_V1">
+                    <Field id="120038" label="* Vagyoni elemek és kiadásuk módja esetén válassza az 1-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos megjelenési formában történik." mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="12" wId="FG4_G13_V1_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                </Layout>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG4_V14">
+                <Field id="120039" label="Válassza a 2-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemtől eltérő formában történik." mandatory="false" readonly="false" searcher="false" style="text--size-14" type="LABEL" webLength="12" wId="FG4_V14_F1" calculated="false" default="false" irids="0" metaType="0"/>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="12" id="120038" style="text--size-14" label="* Vagyoni elemek és kiadásuk módja esetén válassza az 1-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos megjelenési formában történik."/>
+        <GuiLabel grid="12" id="120039" style="text--size-14" label="Válassza a 2-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemtől eltérő formában történik."/>
+        <GuiLabel grid="12" id="120020" style="text--size-14" label="Válassza a 2-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemtől eltérő formában történik."/>
+        <GuiLabel grid="12" id="120019" style="text--size-14" label="* Vagyoni elemek és kiadásuk módja esetén válassza az 1-t, ha a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos megjelenési formában történik."/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Languages>
+            <LanguageCode>HU</LanguageCode>
+            <Language default="true" value="HU">
+                <Text id="900000" value="Új Vagyonelemek hozzáadása"/>
+                <Text id="900001" value="Vagyonelemek törlése"/>
+                <Text id="900002" value="Első"/>
+                <Text id="900003" value="Következő"/>
+                <Text id="900004" value="Előző"/>
+                <Text id="900005" value="Utolsó"/>
+                <Text id="900006" value="Sorszám x. Vagyonelem"/>
+                <Text id="900007" value="Új Vagyonelemek hozzáadása"/>
+                <Text id="900008" value="Vagyonelemek törlése"/>
+                <Text id="900009" value="Első"/>
+                <Text id="900010" value="Következő"/>
+                <Text id="900011" value="Előző"/>
+                <Text id="900012" value="Utolsó"/>
+                <Text id="900013" value="Sorszám x. Vagyonelem"/>
+            </Language>
+        </Languages>
+        <Matrix name="egyseges_titulus">
+            <Value>Dr.=Doktor</Value>
+            <Value>Dr.Dr.=Doktor Doktor</Value>
+            <Value>Id.=Idősb</Value>
+            <Value>Id.Dr.=Idősb. Doktor</Value>
+            <Value>Ifj.=Ifjabb</Value>
+            <Value>Ifj.Dr.=Ifjabb Doktor</Value>
+            <Value>Özv.=Özvegy</Value>
+            <Value>Özv.Dr.=Özvegy Doktor</Value>
+            <Value>Prof.=Professzor</Value>
+            <Value>Dr.Pr.=Doktor Professzor</Value>
+            <Value>Pr.Dr.=Professzor Doktor</Value>
+            <Value>Dr.Habil.=Habilitált Doktor</Value>
+        </Matrix>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="KSZERZM_M_120001.html" id="120001" leaf="true" name="Magánszemélyenkénti összesítő" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120002</FieldGroupId>
+                    <FieldGroupId>120003</FieldGroupId>
+                    <FieldGroupId>120006</FieldGroupId>
+                    <FieldGroupId>120025</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="error">
+            <CalcId>101004</CalcId>
+            <Msg>A vagyonkiadással kapcsolatos adatok, szerzési értékek megadása kötelező. (Hibakód=&lt;M106&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="error">
+            <CalcId>101005</CalcId>
+            <Msg>[Nyomtatvány] [KM][M-01 lap] A KSZERZM-01 lapon a kedvezményezett, juttatásban részesülő magánszemély adatai megegyeznek az M lapon feltüntetett adatokkal. (Hibakód=&lt;992826/M216&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="error">
+            <CalcId>101006</CalcId>
+            <Msg>[Nyomtatvány] [KM][M-01 lap] A KSZERZM-01 lapon az adatszolgáltató adószáma megegyezik a KSZERZM lapon szereplő adatszolgáltató adószámával.   (Hibakód=&lt;992956/M212&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="error">
+            <CalcId>101007</CalcId>
+            <Msg>A vagyonelemek szerzési értékét kötelező megadni! (Hibakód=&lt;M222&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="error">
+            <CalcId>101008</CalcId>
+            <Msg>Akkor kattintson az új vagyonelemek hozzáadása gombra, ha az előző adatait kitöltötte. Új vagyonelemek hozzáadása esetén legalább egy vagyonelem adatait kötelező kitölteni. Szükség esetén használja a vagyonelemek törlése gombot. (Hibakód=&lt;M223&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="error">
+            <CalcId>101009</CalcId>
+            <CalcId>101010</CalcId>
+            <Msg>[Nyomtatvány] [KM] Az A lapon és a magánszemélyenkénti összesítő lapon (M) az adatszolgáltató adószámának és nevének meg kell egyeznie. Eltérés esetén fel kell venni a kapcsolatot az adatszolgáltatás benyújtójával, hogy az adatszolgáltatást az A lapon vagy az M lapon feltüntetett adatszolgáltatóra akarta-e benyújtani. (Hibakód=&lt;1094943/M100&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>101011</CalcId>
+            <Msg>A vagyoni érték kiadásával kapcsolatos adatokra, vagyonelemekre vonatkozó mezőcsoportok közül csak az egyik tölthető ki (2026. augusztus 31. előtti vagy 2026. augusztus 31. utáni). (Hibakód=&lt;M116&gt;)</Msg>
+        </Message>
+        <Message id="8" msgLevel="error">
+            <CalcId>101012</CalcId>
+            <Msg>[Nyomtatvány] [KM][M-02 lap] A KSZERZM-02 lapon az adatszolgáltató adószáma megegyezik a KSZERZM lapon szereplő adatszolgáltató adószámával.   (Hibakód=&lt;1102467/M312&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="error">
+            <CalcId>101013</CalcId>
+            <Msg>[Nyomtatvány] [KM][M-02 lap] A KSZERZM-02 lapon a kedvezményezett, juttatásban részesülő magánszemély adatai megegyeznek az M lapon feltüntetett adatokkal. (Hibakód=&lt;1102471/M316&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="error">
+            <CalcId>101014</CalcId>
+            <Msg>A vagyonelemek szerzési értékét kötelező megadni! (Hibakód=&lt;M322&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="error">
+            <CalcId>101015</CalcId>
+            <Msg>Akkor kattintson az új vagyonelemek hozzáadása gombra, ha az előző adatait kitöltötte. Új vagyonelemek hozzáadása esetén legalább egy vagyonelem adatait kötelező kitölteni. Szükség esetén használja a vagyonelemek törlése gombot. (Hibakód=&lt;M323&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="error">
+            <CalcId>101016</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="13" msgLevel="error">
+            <CalcId>195</CalcId>
+            <CalcId>196</CalcId>
+            <Msg>[KM] Az A lapon és az M lapokon az adatszolgáltató adószámának és nevének azonosnak kell lennie. (Hibakód=&lt;1094942/M101&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="error">
+            <CalcId>221</CalcId>
+            <CalcId>200</CalcId>
+            <CalcId>201</CalcId>
+            <Msg>A beírt adatok nem kezdődhetnek szóközzel. (Hibakód=&lt;M111&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>198</CalcId>
+            <Msg>Hibás a kedvezményezett, juttatásban részesülő magánszemély adóazonosító jele. (Hibakód=&lt;M109&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>335</CalcId>
+            <CalcId>336</CalcId>
+            <CalcId>337</CalcId>
+            <Msg>A kedvezményezett, juttatásban részesülő magánszemély adóazonosító jele, családi neve és utóneve kötelezően kitöltendő. (Hibakód=&lt;M110&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>247</CalcId>
+            <Msg>Az Ön által feltüntetett adóazonosító jel hibás. (Hibakód=&lt;992831/b002&gt;)</Msg>
+        </Message>
+        <Message id="18" msgLevel="error">
+            <CalcId>229</CalcId>
+            <Msg>Ha T betűvel (törléssel) jelölte, hogy a magánszeméllyel kapcsolatosan nem terhelte adatszolgáltatási kötelezettség, akkor a helyesbítést is jelölni kell H-val, és a vagyoni érték kiadásával, szerzési értékkel kapcsolatos adatokat nem kell kitölteni! (Hibakód=&lt;M104&gt;)</Msg>
+        </Message>
+        <Message id="19" msgLevel="error">
+            <CalcId>360</CalcId>
+            <Msg>A vagyonkiadással érintett vagyon adószáma helytelen. (Hibakód=&lt;M218&gt;)</Msg>
+        </Message>
+        <Message id="20" msgLevel="error">
+            <CalcId>384</CalcId>
+            <Msg>A vagyonkiadással érintett vagyon adószáma és az adatszolgáltató adószáma nem egyezhet meg. (Hibakód=&lt;M225&gt;)</Msg>
+        </Message>
+        <Message id="21" msgLevel="error">
+            <CalcId>359</CalcId>
+            <Msg>Kérjük, adja meg a vagyonkiadás (juttatás) időpontját. (Hibakód=&lt;M215&gt;)</Msg>
+        </Message>
+        <Message id="22" msgLevel="error">
+            <CalcId>361</CalcId>
+            <Msg>A vagyonkiadás (juttatás) időpontjának valós dátumnak kell lennie, és meg kell egyeznie az adatszolgáltatás időszakával.  (Hibakód=&lt;M219&gt;)</Msg>
+        </Message>
+        <Message id="23" msgLevel="error">
+            <CalcId>349</CalcId>
+            <CalcId>350</CalcId>
+            <CalcId>351</CalcId>
+            <CalcId>352</CalcId>
+            <CalcId>353</CalcId>
+            <CalcId>354</CalcId>
+            <CalcId>355</CalcId>
+            <CalcId>356</CalcId>
+            <CalcId>357</CalcId>
+            <Msg>A vagyoni elemek kiadásának módjánál kizárólag 1-es vagy 2-es érték írható be, attól függően, hogy a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos (1) vagy az átadott vagyonelemtől eltérő (2) formában történik.  (Hibakód=&lt;M214&gt;)</Msg>
+        </Message>
+        <Message id="24" msgLevel="error">
+            <CalcId>371</CalcId>
+            <CalcId>372</CalcId>
+            <CalcId>373</CalcId>
+            <CalcId>374</CalcId>
+            <CalcId>375</CalcId>
+            <CalcId>376</CalcId>
+            <CalcId>377</CalcId>
+            <CalcId>378</CalcId>
+            <CalcId>379</CalcId>
+            <Msg>A vagyonelem bevitelének időpontja nem lehet későbbi, mint az adatszolgáltatás időszaka. (Hibakód=&lt;M217&gt;)</Msg>
+        </Message>
+        <Message id="25" msgLevel="error">
+            <CalcId>400</CalcId>
+            <CalcId>401</CalcId>
+            <CalcId>402</CalcId>
+            <CalcId>403</CalcId>
+            <CalcId>404</CalcId>
+            <CalcId>405</CalcId>
+            <CalcId>406</CalcId>
+            <CalcId>407</CalcId>
+            <CalcId>408</CalcId>
+            <Msg>Ebben a mezőcsoportban olyan vagyonelemekről szolgáltathat adatot, ahol a vagyonelem bevitelének legkésőbbi dátuma 2026. augusztus 30. lehet.  (Hibakód=&lt;M211&gt;)</Msg>
+        </Message>
+        <Message id="26" msgLevel="error">
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <CalcId>385</CalcId>
+            <Msg>A vagyonelem bevitelének időpontja nem lehet későbbi a vagyonelem kiadásának időpontjától. (Hibakód=&lt;M226&gt;)</Msg>
+        </Message>
+        <Message id="27" msgLevel="warning">
+            <CalcId>391</CalcId>
+            <CalcId>392</CalcId>
+            <CalcId>393</CalcId>
+            <CalcId>394</CalcId>
+            <CalcId>395</CalcId>
+            <CalcId>396</CalcId>
+            <CalcId>397</CalcId>
+            <CalcId>398</CalcId>
+            <CalcId>399</CalcId>
+            <Msg>Az Szja tv. 65/C. § 2023. szeptember 12-ei hatálybalépése előtt vagyonkezelésbe adott vagy magánalapítvány részére tulajdonba adott vagyonnal összefüggésben nem keletkezik adatszolgáltatási kötelezettség. (Hibakód=&lt;M210&gt;)</Msg>
+        </Message>
+        <Message id="28" msgLevel="error">
+            <CalcId>340</CalcId>
+            <CalcId>341</CalcId>
+            <CalcId>342</CalcId>
+            <CalcId>343</CalcId>
+            <CalcId>344</CalcId>
+            <CalcId>345</CalcId>
+            <CalcId>346</CalcId>
+            <CalcId>347</CalcId>
+            <CalcId>348</CalcId>
+            <Msg>Kérjük, töltsön ki minden adatot a vagyoni elemre vonatkozóan! (Hibakód=&lt;M213&gt;)</Msg>
+        </Message>
+        <Message id="29" msgLevel="warning">
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <CalcId>381</CalcId>
+            <Msg>A vagyonelemek szerzési értékét forintban kell megadni, kérjük vizsgálja felül a beírt összeg helyességét. (Hibakód=&lt;M221&gt;)</Msg>
+        </Message>
+        <Message id="30" msgLevel="error">
+            <CalcId>436</CalcId>
+            <Msg>A vagyonkiadással érintett vagyon adószáma helytelen. (Hibakód=&lt;M318&gt;)</Msg>
+        </Message>
+        <Message id="31" msgLevel="error">
+            <CalcId>442</CalcId>
+            <Msg>A vagyonkiadással érintett vagyon adószáma és az adatszolgáltató adószáma nem egyezhet meg. (Hibakód=&lt;M325&gt;)</Msg>
+        </Message>
+        <Message id="32" msgLevel="error">
+            <CalcId>427</CalcId>
+            <Msg>Kérjük, adja meg a vagyonkiadás (juttatás) időpontját. (Hibakód=&lt;M315&gt;)</Msg>
+        </Message>
+        <Message id="33" msgLevel="error">
+            <CalcId>437</CalcId>
+            <Msg>A vagyonkiadás (juttatás) időpontjának valós dátumnak kell lennie, és meg kell egyeznie az adatszolgáltatás időszakával.  (Hibakód=&lt;M319&gt;)</Msg>
+        </Message>
+        <Message id="34" msgLevel="error">
+            <CalcId>411</CalcId>
+            <CalcId>412</CalcId>
+            <CalcId>413</CalcId>
+            <CalcId>414</CalcId>
+            <CalcId>415</CalcId>
+            <CalcId>416</CalcId>
+            <CalcId>417</CalcId>
+            <CalcId>418</CalcId>
+            <Msg>Kérjük, töltsön ki minden adatot a vagyoni elemre vonatkozóan! (Hibakód=&lt;M313&gt;)</Msg>
+        </Message>
+        <Message id="35" msgLevel="warning">
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <CalcId>439</CalcId>
+            <Msg>A vagyonelemek szerzési értékét forintban kell megadni, kérjük vizsgálja felül a beírt összeg helyességét. (Hibakód=&lt;M321&gt;)</Msg>
+        </Message>
+        <Message id="36" msgLevel="error">
+            <CalcId>429</CalcId>
+            <CalcId>430</CalcId>
+            <CalcId>431</CalcId>
+            <Msg>A vagyonelem vagyonrendelő, alapító, csatlakozó magánszemély által történő megszerzésének időpontja nem lehet későbbi, mint az adatszolgáltatás időszaka.  (Hibakód=&lt;M317&gt;)</Msg>
+        </Message>
+        <Message id="37" msgLevel="error">
+            <CalcId>443</CalcId>
+            <CalcId>443</CalcId>
+            <CalcId>443</CalcId>
+            <Msg>A vagyonelem vagyonrendelő, alapító, csatlakozó magánszemély által történő megszerzésének időpontja nem lehet későbbi a vagyonelem kiadásának időpontjától. (Hibakód=&lt;M326&gt;)</Msg>
+        </Message>
+        <Message id="38" msgLevel="error">
+            <CalcId>419</CalcId>
+            <CalcId>420</CalcId>
+            <CalcId>421</CalcId>
+            <CalcId>422</CalcId>
+            <CalcId>423</CalcId>
+            <CalcId>424</CalcId>
+            <CalcId>425</CalcId>
+            <CalcId>426</CalcId>
+            <Msg>A vagyoni elemek kiadásának módjánál kizárólag 1-es vagy 2-es érték írható be, attól függően, hogy a vagyonelem kiadása a vagyonrendelő, alapító (csatlakozó) által átadott vagyonelemmel azonos (1) vagy az átadott vagyonelemtől eltérő (2) formában történik. (Hibakód=&lt;M314&gt;)</Msg>
+        </Message>
+        <Message id="39" msgLevel="error">
+            <CalcId>268</CalcId>
+            <Msg>A dinamikus lapokat folyamatos sorszámozással kell ellátni. (Hibakód=&lt;M117&gt;)</Msg>
+        </Message>
+        <Message id="40" msgLevel="error">
+            <CalcId>380</CalcId>
+            <Msg>A 12. sorban a vagyonelemek szerzési értéke megegyezik a 3-11. sorokban található vagyonelemek szerzési értékének összegével. (Hibakód=&lt;M220&gt;)</Msg>
+        </Message>
+        <Message id="41" msgLevel="error">
+            <CalcId>409</CalcId>
+            <Msg>A dinamikus lapokat folyamatos sorszámozással kell ellátni. (Hibakód=&lt;M300&gt;)</Msg>
+        </Message>
+        <Message id="42" msgLevel="error">
+            <CalcId>438</CalcId>
+            <Msg>A 12. sorban a vagyonelemek szerzési értéke megegyezik a 3-11. sorokban található vagyonelemek szerzési értékének összegével. (Hibakód=&lt;M320&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120002</SearchFieldGroupId>
+        <SearchFieldGroupId>120003</SearchFieldGroupId>
+        <SearchFieldGroupId>120006</SearchFieldGroupId>
+        <SearchFieldGroupId>120025</SearchFieldGroupId>
+        <ValuesList id="2304" index="2">
+            <List>H</List>
+            <Value>H</Value>
+        </ValuesList>
+        <ValuesList id="2688" index="3">
+            <List>T</List>
+            <Value>T</Value>
+        </ValuesList>
+        <ValuesList id="1509378" index="4">
+            <List>1</List>
+            <List>2</List>
+            <Value>1</Value>
+            <Value>2</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
